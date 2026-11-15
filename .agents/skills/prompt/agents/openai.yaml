@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt para otra sesión"
+  short_description: "Prompt autocontenido para delegar o continuar una tarea"
+  default_prompt: "Usa $prompt para preparar un prompt que otra sesión pueda ejecutar."

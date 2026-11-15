@@ -112,4 +112,4 @@ El comportamiento end-to-end que este ticket hace funcionar, desde la perspectiv
 
 En los tickets ejecutables por un agente, evitar rutas de archivos específicas o snippets de código — se quedan obsoletos rápido. Excepción: si un prototipo produjo un snippet que codifica una decisión con más precisión que la prosa (máquina de estados, reducer, schema, forma de un tipo), inlinearlo y anotar brevemente que vino de un prototipo. Recortar a las partes ricas en decisión — no una demo funcional, solo lo importante.
 
-Trabajar los tickets `ready-for-agent` del frontier un ticket por vez con `implement`, limpiando el contexto entre tickets. Los tickets `Manual` los ejecuta el usuario.
+Trabajar los tickets `ready-for-agent` del frontier un ticket por vez, limpiando el contexto entre tickets. Los tickets `Manual` los ejecuta el usuario.

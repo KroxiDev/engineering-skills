@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan para otra sesión"
+  short_description: "Plan ejecutable guardado en ~/Projects/to-do"
+  default_prompt: "Usa $to-plan para convertir esta conversación en un plan para otra sesión."

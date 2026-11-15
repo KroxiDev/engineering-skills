@@ -1,0 +1,7 @@
+interface:
+  display_name: "Consulta"
+  short_description: "Responde en solo lectura y en pocas palabras"
+  default_prompt: "Usa $consulta para responder esta pregunta sin hacer cambios."
+
+policy:
+  allow_implicit_invocation: false

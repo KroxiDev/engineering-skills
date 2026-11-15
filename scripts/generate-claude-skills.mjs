@@ -12,38 +12,22 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const CLAUDE_OVERRIDES = {
-  "batch-grill-me": { disableModelInvocation: true },
-  caveman: {
-    argumentHint: "lite | full | ultra (por defecto: full)",
-    disableModelInvocation: true,
-  },
-  "continue-task": {
-    argumentHint: "¿En qué debería centrarse la próxima sesión?",
+  consulta: {
+    argumentHint: "[tope de palabras] <consulta>",
     disableModelInvocation: true,
   },
   "git-worktree": { disableModelInvocation: true },
   "gpt-review": { name: "claude-review", disableModelInvocation: true },
   "grill-me": { disableModelInvocation: true },
   "grill-with-docs": { disableModelInvocation: true },
-  implement: { disableModelInvocation: true },
   "improve-codebase-architecture": { disableModelInvocation: true },
-  "loop-me": {
-    argumentHint: "Un workflow a diseñar, o nada para salir a buscar uno",
-    disableModelInvocation: true,
+  prompt: {
+    argumentHint: "Tarea para la otra sesión, o nada para continuar la actual",
   },
-  "request-refactor-plan": { disableModelInvocation: true },
   retro: { disableModelInvocation: true },
   "setup-ts-deep-modules": { disableModelInvocation: true },
-  teach: {
-    argumentHint: "¿Sobre qué te gustaría aprender?",
-    disableModelInvocation: true,
-  },
   "to-spec": { disableModelInvocation: true },
   "to-tickets": { disableModelInvocation: true },
-  triage: { disableModelInvocation: true },
-  "wait-what": { disableModelInvocation: true },
-  wayfinder: { disableModelInvocation: true },
-  "writing-great-skills": { disableModelInvocation: true },
 };
 
 const repositoryRoot = dirname(dirname(fileURLToPath(import.meta.url)));
