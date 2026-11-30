@@ -1,0 +1,7 @@
+interface:
+  display_name: "Refinar ticket"
+  short_description: "Solo las preguntas que debe responder el dueño"
+  default_prompt: "Usa $refinar-ticket para refinar este ticket y preparar las preguntas para su dueño."
+
+policy:
+  allow_implicit_invocation: false

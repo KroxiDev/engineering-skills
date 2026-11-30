@@ -24,6 +24,10 @@ const CLAUDE_OVERRIDES = {
   prompt: {
     argumentHint: "Tarea para la otra sesión, o nada para continuar la actual",
   },
+  "refinar-ticket": {
+    argumentHint: "<link, texto o archivo del ticket>",
+    disableModelInvocation: true,
+  },
   retro: { disableModelInvocation: true },
   "setup-ts-deep-modules": { disableModelInvocation: true },
   "to-spec": { disableModelInvocation: true },
