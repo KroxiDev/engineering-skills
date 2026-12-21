@@ -1,6 +1,6 @@
 interface:
   display_name: "Refinar ticket"
-  short_description: "Solo las preguntas que debe responder el dueño"
+  short_description: "Preguntas para el dueño y resumen opcional de acuerdos"
   default_prompt: "Usa $refinar-ticket para refinar este ticket y preparar las preguntas para su dueño."
 
 policy:

@@ -1,6 +1,6 @@
 ---
 name: refinar-ticket
-description: Refina un ticket y devuelve solo las preguntas que debe responder su dueño.
+description: Refina un ticket con preguntas para su dueño y ofrece resumir lo acordado.
 argument-hint: "<link, texto o archivo del ticket>"
 disable-model-invocation: true
 ---

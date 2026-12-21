@@ -79,7 +79,7 @@ Los marcados `auto` se activan solos cuando la descripción encaja con la tarea.
 | `migrate-to-shoehorn`           | auto       | Migra tests de type assertions `as` a `@total-typescript/shoehorn`.                       |
 | `prompt`                        | auto       | Escribe un prompt autocontenido para que otra sesión haga o continúe una tarea.           |
 | `prototype`                     | auto       | Construye un prototipo descartable para responder una pregunta de diseño.                 |
-| `refinar-ticket`                | usuario    | Refina un ticket y devuelve solo las preguntas que debe responder su dueño.               |
+| `refinar-ticket`                | usuario    | Refina un ticket con preguntas para su dueño y ofrece resumir lo acordado.                |
 | `research`                      | auto       | Investiga contra fuentes primarias y captura los hallazgos como Markdown.                 |
 | `resolving-merge-conflicts`     | auto       | Resuelve un conflicto de merge o rebase en progreso.                                      |
 | `retro`                         | usuario    | Revisa una sesión y propone mejoras al entorno del agente, ordenadas por severidad.       |

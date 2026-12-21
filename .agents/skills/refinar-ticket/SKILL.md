@@ -1,6 +1,6 @@
 ---
 name: refinar-ticket
-description: Refina un ticket y devuelve solo las preguntas que debe responder su dueño.
+description: Refina un ticket con preguntas para su dueño y ofrece resumir lo acordado.
 ---
 
 Refinar en **solo lectura**, también en el gestor de tickets, el ticket que indique el usuario por link, texto o archivo. Partir de su intención y llegar al mínimo de preguntas para su dueño (negocio o producto).
@@ -14,6 +14,12 @@ Refinar en **solo lectura**, también en el gestor de tickets, el ticket que ind
    - Un supuesto afirma un solo comportamiento y tiene respaldo en esas fuentes; si no, la duda no se puede inferir.
 5. **Responder** en breve, solo con:
    - La intención.
-   - Las preguntas, en un bloque de código listo para pegar, o el aviso de que no hay. Cada una empieza por la pregunta, concreta y fácil de responder; en la línea siguiente, hasta 50 palabras de contexto: qué pasa hoy, si se sabe, y una propuesta. Usar los términos del ticket, sin nombres de código ni conceptos técnicos ajenos.
+   - Las dudas en un bloque de código listo para pegar, o el aviso de que no hay. Separar con una línea en blanco cada parte de la duda y cada duda entre sí. Usar los términos del ticket, sin nombres de código ni tecnicismos ajenos.
+     - `*1. ¿Pregunta concreta?*` con numeración consecutiva.
+     - Hasta 50 palabras de contexto sobre qué pasa hoy, si se sabe, y por qué surge la duda.
+     - `*Propuesta:*` seguida de una recomendación breve y concreta.
    - Aparte, si los hay, los supuestos importantes, los acuerdos técnicos y lo que no se pudo abrir, porque podría resolver alguna duda. Omitir los detalles menores.
-6. **Revisar las respuestas** cuando el usuario las traiga: indicar qué sigue abierto y qué contradice al ticket. Redactar el comentario con las definiciones solo si lo pide; lo publica el usuario.
+6. **Revisar las respuestas** cuando el usuario las traiga: indicar qué sigue abierto y qué contradice al ticket.
+7. **Cerrar el refinamiento** cuando no queden dudas abiertas, incluso si no hubo preguntas. Preguntar «¿Querés un resumen de lo refinado para dejarlo en el ticket?». Si acepta, devolver solo el comentario listo para copiar y pegar, sin publicarlo.
+   - Titular **Definiciones de refinamiento**. Agregar «Acordado con …» solo si consta con quién se acordó.
+   - Numerar los temas con subtítulos breves. Explicar qué cambia y qué se mantiene. Usar viñetas para casos o excepciones. Incluir solo definiciones confirmadas.
