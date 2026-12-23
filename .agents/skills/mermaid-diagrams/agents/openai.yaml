@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diagramas Mermaid"
+  short_description: "Dibuja diagramas pequeños en la terminal"
+  default_prompt: "Usa $mermaid-diagrams para mostrar este flujo en la terminal."

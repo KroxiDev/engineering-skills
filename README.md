@@ -1,6 +1,6 @@
 # Engineering Skills
 
-Colección de **27 skills por plataforma** de ingeniería en español neutro para [OpenAI Codex](https://developers.openai.com/codex/) y [Claude Code](https://code.claude.com/docs). La revisión independiente se llama `gpt-review` en Codex y `claude-review` en Claude Code.
+Colección de **28 skills por plataforma** de ingeniería en español neutro para [OpenAI Codex](https://developers.openai.com/codex/) y [Claude Code](https://code.claude.com/docs). La revisión independiente se llama `gpt-review` en Codex y `claude-review` en Claude Code.
 
 Cubre el ciclo completo: diseño de codebase, modelado de dominio, TDD, revisión de código, diagnóstico de bugs, planificación, traspasos entre sesiones y construcción de skills.
 
@@ -76,6 +76,7 @@ Los marcados `auto` se activan solos cuando la descripción encaja con la tarea.
 | `grill-with-docs`               | usuario    | Como `grill-me`, creando ADRs y glosario sobre la marcha.                                 |
 | `grilling`                      | auto       | Interroga un plan, decisión o idea hasta el entendimiento compartido.                     |
 | `improve-codebase-architecture` | usuario    | Escanea el codebase buscando oportunidades de profundización y las reporta en HTML.       |
+| `mermaid-diagrams`              | auto       | Dibuja diagramas pequeños en la terminal y entrega los grandes como bloque Mermaid.       |
 | `migrate-to-shoehorn`           | auto       | Migra tests de type assertions `as` a `@total-typescript/shoehorn`.                       |
 | `prompt`                        | auto       | Escribe un prompt autocontenido para que otra sesión haga o continúe una tarea.           |
 | `prototype`                     | auto       | Construye un prototipo descartable para responder una pregunta de diseño.                 |
